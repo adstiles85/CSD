@@ -1,0 +1,38 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Microsoft Office temporary lock files
+~$*
+
+# JVM crash/replay logs and development logs
+hs_err_pid*.log
+replay_pid*.log
+*.log
+
+# Generated Java output (source files remain tracked)
+*.class
+**/out/production/
+
+# Local IDE state (preserve shared project configuration)
+**/.idea/workspace.xml
+**/.idea/tasks.xml
+**/nbproject/private/
+
+# Existing local NetBeans build exclusions
+/CSD-420/module-9/MySQLTestProject/nbproject/private/
+/CSD-420/module-9/MySQLTestProject/build/
+
+# Python and JavaScript dependency caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+!.env.sample
